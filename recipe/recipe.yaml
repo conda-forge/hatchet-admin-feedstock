@@ -1,5 +1,5 @@
 context:
-  version: "0.121.4"
+  version: "0.121.5"
 
 package:
   name: hatchet-admin
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/hatchet-dev/hatchet/archive/refs/tags/v${{ version }}.zip
-    sha256: ec048c804169269254c0552e8409bbaacb905f2baebb3339d784f348c5a3697d
+    sha256: 2cca861af58d4495117e78d53f90e1dd54067ba43ac6896448e4e449ebeb462a
     target_directory: src
   - url: https://raw.githubusercontent.com/mattn/go-localereader/6bae6c923850ab5e0da9f36f69811ffe17064228/LICENSE
     sha256: dceede03550621e65ec7b79fcba87cf6dbb9d31132a8ae71a8fe8ceec0af7da3
